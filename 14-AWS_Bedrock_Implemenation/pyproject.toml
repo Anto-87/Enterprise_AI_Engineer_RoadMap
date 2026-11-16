@@ -1,0 +1,20 @@
+[project]
+name = "14-aws-bedrock-implemenation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Anto-87", email = "Antochris1987@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "awscli>=1.46.3",
+    "boto3>=1.44.3",
+]
+
+[project.scripts]
+14-aws-bedrock-implemenation = "14_aws_bedrock_implemenation:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
