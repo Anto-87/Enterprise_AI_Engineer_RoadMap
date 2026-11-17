@@ -3,6 +3,7 @@ venv/
 .venv/
 env/
 ENV/
+awsbedrockvenv/
 
 # Python
 __pycache__/
@@ -15,6 +16,7 @@ __pycache__/
 # Model creation folders
 #models/
 #*.pkl
+faiss_index/
 
 # Dataset folders
 dataset/
