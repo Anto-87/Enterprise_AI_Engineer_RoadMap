@@ -36,3 +36,7 @@ uv.lock
 
 # checkpoint files
 .langgraph_api/
+
+#aws setup
+15-AWS_Lambda_Bedrock/python/*
+15-AWS_Lambda_Bedrock/*.zip
