@@ -1,0 +1,5 @@
+crewai
+youtube-transcript-api>=1.0.0
+streamlit
+python-dotenv
+yt-dlp
