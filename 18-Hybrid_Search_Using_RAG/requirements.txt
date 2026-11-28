@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain_huggingface
+langchain-pinecone
+sentence_transformers
+pinecone
+pinecone-text
+python-dotenv
+ipykernel
